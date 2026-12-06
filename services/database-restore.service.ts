@@ -1,5 +1,5 @@
 import * as DocumentPicker from "expo-document-picker";
-import * as FileSystem from "expo-file-system";
+import * as FileSystem from "expo-file-system/legacy";
 import {backupDatabaseAsync, openDatabaseAsync, SQLiteDatabase} from "expo-sqlite";
 import db from "../db/db";
 import {IDatabaseRestorePreview} from "../models/interfaces";

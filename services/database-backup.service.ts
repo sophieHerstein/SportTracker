@@ -1,4 +1,4 @@
-import * as FileSystem from "expo-file-system";
+import * as FileSystem from "expo-file-system/legacy";
 import * as Sharing from "expo-sharing";
 import {backupDatabaseAsync, openDatabaseAsync} from "expo-sqlite";
 import db from "../db/db";
